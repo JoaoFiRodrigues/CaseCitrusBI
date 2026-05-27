@@ -1,4 +1,4 @@
-# Case Técnico — Analista de Business Intelligence
+# Case Técnico | Analista de Business Intelligence
 
 ## Objetivo
 
